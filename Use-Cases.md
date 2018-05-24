@@ -6,3 +6,9 @@ Please add use cases below.
 - The evaluator doesn't want to spend time hunting for the location of errors. They need to be able to click on an error and immediately be taken to the issue.
 - The evaluator needs to view the underlying markup without having to go back to the source epub, as there may not be any problems with the content they are reviewing. It should be easy to open the dev tools view to inspect the markup at their current location.
 - The evaluator doesn't want to spend time looking up all the manual checks while verifying the content, but wants to be able to click on an element and view a list of relevant checks.
+- Optionally, run epubcheck first
+- If running with SMART plugin/option: Insert SMART metadata into source files and rebuild book
+- Export any/all reports
+- As Ace grows to report on all checks rather than just violations, the GUI should support viewing markup for all checks. This way, a user could see where they did things the right way.
+- Integrated text editor (note: Atom is written in electron so it could be a good candidate)
+- Integrated KB

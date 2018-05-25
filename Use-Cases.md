@@ -6,6 +6,9 @@ Please add use cases below.
 - The evaluator doesn't want to spend time hunting for the location of errors. They need to be able to click on an error and immediately be taken to the issue.
 - The evaluator needs to view the underlying markup without having to go back to the source epub, as there may not be any problems with the content they are reviewing. It should be easy to open the dev tools view to inspect the markup at their current location.
 - The evaluator doesn't want to spend time looking up all the manual checks while verifying the content, but wants to be able to click on an element and view a list of relevant checks.
+- The evaluator needs a way to see all in-progress and completed reports without having to open each publication.
+- The evaluator wants to publish the final report directly to an ftp location without saving out the html and manually loading it. Should support transfers/saved connections.
+- The evualator wants to be able to log in using their preferred email/social media account instead of having to remember another login.
 - Optionally, run epubcheck first
 - If running with SMART plugin/option: Insert SMART metadata into source files and rebuild book
 - Export any/all reports

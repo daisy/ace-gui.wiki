@@ -15,3 +15,4 @@ Please add use cases below.
 - As Ace grows to report on all checks rather than just violations, the GUI should support viewing markup for all checks. This way, a user could see where they did things the right way.
 - Integrated text editor (note: Atom is written in electron so it could be a good candidate)
 - Integrated KB
+- A 3rd party certifier or Q&A department marks the regions inside a publication with errors, add helpful notes either inline or through annotations and share the same with the production team.

@@ -11,7 +11,7 @@ Please add use cases below.
 - The evaluator needs a way to see all in-progress and completed reports without having to open each publication.
 - The evaluator wants to delete/sort/organize in-progress and completed reports, to clean her workspace
 - The evaluator wants to publish the final report directly to an ftp location without saving out the html and manually loading it. Should support transfers/saved connections.
-- The evualator wants to be able to log in using their preferred email/social media account instead of having to remember another login.
+- The evaluator wants to be able to log in using their preferred email/social media account instead of having to remember another login.
 - Optionally, run epubcheck first
 - If running with SMART plugin/option: Insert SMART metadata into source files and rebuild book
 - Export any/all reports

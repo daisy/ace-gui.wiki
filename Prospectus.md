@@ -29,7 +29,8 @@ The user will be asked to answer the question if the portion shown conforms to t
 Several buttons will be available, “conforms” “fails” and “could use improvement” along with a previous and next button. An edit box is available for the operator to provide any type of guidance to the production department or author.
 
 It is also possible to select, “all items in this category conforms.” We believe that if the operator knows that the production process consistently and correctly adds alt text, for example, then there is no need to go through each and every image in the title for inspection, but of course one could go through each one.
-Context Sensitive Help
+
+## Context Sensitive Help
 
 The Knowledge Base from DAISY will be available for all of the items to be checked. The operator can ask for help with this success criteria and the specific item will be shown. This will make it easy for the person to quickly identify what is conforming or not.
 
@@ -37,7 +38,7 @@ The Knowledge Base from DAISY will be available for all of the items to be check
 
 The report can be saved at any point and continued. Once completed, the report can be provided to the author or the production department for improving the content and the workflow process. Links are provided in the report to go to the exact location identified as needing work. Once the EPUB 3 is regenerated, Ace++ can reload the report and inspect items marked for consideration. Many reports can be saved and retrieved at any time.
 
-### Training with Ace++
+## Training with Ace++
 
 We envision providing three sample EPUB 3 titles with the most common errors. One corporate document, one trade title, and one educational title will be available to provide practice in using the tool.
 

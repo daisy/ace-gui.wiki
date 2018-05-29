@@ -47,7 +47,7 @@ We envision the following markets as requiring a tool like Ace++ to verify acces
 * Third-party certifiers
 * Accessibility consultants
 * Course and curriculum designers
-** Open Educational Resource (OER) developers
+  ** Open Educational Resource (OER) developers
 * Institutional document designers
 
 ### Training with Ace++

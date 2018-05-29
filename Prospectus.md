@@ -11,9 +11,9 @@ We have Ace by DAISY for automatic checking of approximately 35% of accessibilit
 
 The DAISY Consortium is considering a software development project to deliver an interactive EPUB evaluation tool that will guide a person to develop a report that can be used in a wide range of ways.  We do not know if the various users we envision actually want such a tool. For this reason, we are circulating this prospectus to get feedback and to help us decide if it is a Go or No-Go to develop the tool.
 
-## Ace++ Description
+## Proposed Solution
 
-Ace++ is envisioned to be an application that examines an EPUB 3 publication and launches a guided evaluation process of the accessibility based on WCAG success criteria. DAISY is in the process of rolling out both Ace by DAISY and SMART, the Simple Manual Accessibility Reporting Tool, which uses Ace's reports to inform its presentation of a guided checklist. Right now, these tools are separate but can work together.
+Ace++ is envisioned to be an application that examines an EPUB 3 publication and launches a guided evaluation process of the accessibility based on WCAG success criteria. DAISY has just released Ace by DAISY and SMART, the Simple Manual Accessibility Reporting Tool, which uses Ace's reports to inform its presentation of a guided checklist. Right now, these tools are separate but can work together.
 
 Ace++ would combine the functionality of these two products, plus the Knowledge Base, into one streamlined interactive desktop application. It will guide the user through evaluating the accessibility of an EPUB 3 publication, including both automated and manual steps. The output of Ace++ will be a report that details exactly what items need to be improved for accessibility. It is intended for people who are performing an extensive audit of a single publication, but it can be used to provide feedback to improve production processes. It will also be a wonderful training experience for anybody needing to learn about accessible publications of all kinds.
 

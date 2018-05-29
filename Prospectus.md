@@ -4,10 +4,9 @@ A prospectus for software development.
 
 By George, Avneesh, Romain, and Marisa
 
-## Problem statement
+## Problem Statement
 
 We have Ace by DAISY for automatic checking of approximately 35% of accessibility issues. We have SMART which provides a comprehensive checklist of items to be manually evaluated. We also have the Knowledge Base for authoritative accessibility success criteria. What we do not have are many people with the expertise to put the three pieces together. Software is needed to empower human intelligence by guiding, educating, and streamlining conformance verification.
-
 
 The DAISY Consortium is considering a software development project to deliver an interactive EPUB evaluation tool that will guide a person to develop a report that can be used in a wide range of ways.  We do not know if the various users we envision actually want such a tool. For this reason, we are circulating this prospectus to get feedback and to help us decide if it is a Go or No-Go to develop the tool.
 
@@ -19,11 +18,11 @@ Ace++ would combine the functionality of these two products, plus the Knowledge 
 
 ### The User Interface Envisioned
 
-After browsing for an EPUB, the fileset is analyzed and Ace++ presents the user with a step-by-step view of accessibility success criteria. Alongside the criteria are synchronized parallel views of the rendered document plus the source code. The user is asked to respond to accessibility success criteria by choosing "conforms" or "fails", as well as by including notes for improvement.
+After browsing for an EPUB, the fileset is analyzed and Ace++ presents the user with a step-by-step view of accessibility success criteria. Alongside the criteria are synchronized parallel views of the rendered document plus the source code. The user is asked to respond to accessibility success criteria by choosing "conforms" or "fails"; in the case of failure, the user may associate a specific location with each issue as well as enter notes. 
 
-The application will include context-sensitive help. This covers how to use the program itself, seamless integration with the Knowledge Base from DAISY, and guidelines for fixing individual issues.
+The application will include context-sensitive help. This covers how to use the program itself, seamless integration with the Knowledge Base from DAISY, and guidelines for identifying and fixing individual issues.
 
-### What Happens to the report
+### What Happens to the Report
 
 The report can be saved at any point and continued. Once completed, the report can be provided to the author or the production department for improving the content and the workflow process. Links are provided in the report to go to the exact location identified as needing work.
 
@@ -42,11 +41,11 @@ We envision the following markets as requiring a tool like Ace++ to verify acces
   * Open Educational Resource (OER) developers
 * Institutional document designers
 
-### Accessibility training and awareness
+### Accessibility Training and Awareness
 
 Because it offers a step-by-step, guided approach to accessibility conformance, Ace++ will be an excellent training tool. By providing sample EPUB 3 titles with the most common errors, Ace++ will be well-suited for use in workshops and training programs. 
 
-## Questions to you
+## Questions for You
 
 * Do you think this tool is needed in the digital publishing industry?
 * How would you use it in your organization?

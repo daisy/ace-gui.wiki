@@ -38,7 +38,7 @@ The Knowledge Base from DAISY will be available for all of the items to be check
 
 ## What Happens to the report
 
-The report can be saved at any point and continued. Once completed, the report can be provided to the author or the production department for improving the content and the workflow process. Links are provided in the report to go to the exact location identified as needing work. Many reports can be saved and retrieved at any time.
+The report can be saved at any point and continued. Once completed, the report can be provided to the author or the production department for improving the content and the workflow process. Links are provided in the report to go to the exact location identified as needing work.
 
 ## Training with Ace++
 

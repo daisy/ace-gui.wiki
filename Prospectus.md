@@ -6,7 +6,9 @@ By George, Avneesh, Romain, and Marisa
 
 ## Problem statement
 
-We have Ace by DAISY for automatic checking of approximately 35% of accessibility issues. We have SMART which provides a comprehensive checklist of items to be evaluated. We also have the Knowledge Base for authoritative accessibility success criteria. What we do not have are many people with the expertise to put the three pieces together to make clear recommendations for improving the accessibility of their EPUB titles.  There is no software that guides, and educates  the evaluation process.
+We have Ace by DAISY for automatic checking of approximately 35% of accessibility issues. We have SMART which provides a comprehensive checklist of items to be evaluated. We also have the Knowledge Base for authoritative accessibility success criteria. What we do not have are many people with the expertise to put the three pieces together. Software is needed to empower human intelligence by guiding, educating, and streamlining conformance verification.
+
+
 The DAISY Consortium is considering a software development project to deliver an interactive EPUB evaluation tool that will guide a person to develop a report that can be used in a wide range of ways.  We do not know if the various users we envision actually want such a tool. For this reason, we are circulating this prospectus to get feedback and to help us decide if it is a Go or No-Go to develop the tool.
 Proposed Solution
 

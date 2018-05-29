@@ -19,17 +19,9 @@ Ace++ would combine the functionality of these two products, plus the Knowledge 
 
 ### The User Interface Envisioned
 
-After browsing for an EPUB, A list of WCAG success criteria will be available, with the first one shown, i.e. we are manually evaluating the EPUB 3 for this particular success criteria. There will be a split screen with a browser view of a portion of content, and the XHTML or CSS code in the lower portion of the screen. The view automatically adjusts to show the portion of the title in question.
+After browsing for an EPUB, the fileset is analyzed and Ace++ presents the user with a step-by-step view of accessibility success criteria. Alongside the criteria are synchronized parallel views of the rendered document plus the source code. The user is asked to respond to accessibility success criteria by choosing "conforms" or "fails", as well as by including notes for improvement.
 
-The user will be asked to answer the question if the portion shown conforms to this success criteria for the particular item in focus in the browser view.
-
-Several buttons will be available, “conforms” “fails” and “could use improvement” along with a previous and next button. An edit box is available for the operator to provide any type of guidance to the production department or author.
-
-It is also possible to select, “all items in this category conforms.” We believe that if the operator knows that the production process consistently and correctly adds alt text, for example, then there is no need to go through each and every image in the title for inspection, but of course one could go through each one.
-
-### Context Sensitive Help
-
-The Knowledge Base from DAISY will be available for all of the items to be checked. The operator can ask for help with this success criteria and the specific item will be shown. This will make it easy for the person to quickly identify what is conforming or not.
+The application itself will include context-sensitive help. This covers both how to use the program itself as well as seamless integration with the Knowledge Base from DAISY.
 
 ### What Happens to the report
 
@@ -50,7 +42,7 @@ We envision the following markets as requiring a tool like Ace++ to verify acces
   * Open Educational Resource (OER) developers
 * Institutional document designers
 
-### Training
+### Accessibility training and awareness
 
 Because it offers a step-by-step, guided approach to accessibility conformance, Ace++ will be an excellent training tool. By providing sample EPUB 3 titles with the most common errors, Ace++ will be well-suited for use in workshops and training programs. 
 

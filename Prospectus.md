@@ -21,7 +21,7 @@ Ace++ would combine the functionality of these two products, plus the Knowledge 
 
 After browsing for an EPUB, the fileset is analyzed and Ace++ presents the user with a step-by-step view of accessibility success criteria. Alongside the criteria are synchronized parallel views of the rendered document plus the source code. The user is asked to respond to accessibility success criteria by choosing "conforms" or "fails", as well as by including notes for improvement.
 
-The application itself will include context-sensitive help. This covers both how to use the program itself as well as seamless integration with the Knowledge Base from DAISY.
+The application will include context-sensitive help. This covers how to use the program itself, seamless integration with the Knowledge Base from DAISY, and guidelines for fixing individual issues.
 
 ### What Happens to the report
 

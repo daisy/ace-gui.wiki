@@ -6,9 +6,17 @@ By George, Avneesh, Romain, and Marisa
 
 ## Problem Statement
 
-We have Ace by DAISY for automatic checking, which in any case covers approximately a third of accessibility issues. We have SMART which provides a comprehensive checklist of items to be manually evaluated. We also have the Knowledge Base for authoritative accessibility success criteria. What we do not have are many people with the expertise to put the three pieces together. Software is needed to empower human intelligence by guiding, educating, and streamlining conformance verification.
+There are currently three main tools to perform accessibility conformance checking of EPUB publications:
 
-The DAISY Consortium is considering a software development project to deliver an interactive EPUB evaluation tool that will guide a person to develop a report that can be used in a wide range of ways.  We do not know if the various users we envision actually want such a tool. For this reason, we are circulating this prospectus to get feedback and to help us decide if it is a Go or No-Go to develop the tool.
+- Ace by DAISY provides automatic checking and covers approximately a third of accessibility issues;
+- SMART provides a comprehensive checklist of items to be manually evaluated;
+- the Accessible Publishing Knowledge Base provides authoritative accessibility success criteria.
+
+Although these tools can be used by anyone, there are not enough people with the expertise to effectively and efficiently use them in conjunction with each other. Software is needed to empower human intelligence by guiding, educating, and streamlining conformance verification.
+
+The DAISY Consortium is considering a software development project to deliver an interactive EPUB evaluation tool that will guide users through the evaluation process and enable them to develop reports for a variety of uses (internal reporting, external reporting, feedback, etc.).
+
+What we need to determine is whether there is enough interest in such a tool to justify its creation and offset its costs. For this reason, we are circulating this prospectus to get feedback and to help us decide if it is a Go or No-Go to develop the tool.
 
 ## Proposed Solution
 

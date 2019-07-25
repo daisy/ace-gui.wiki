@@ -2,7 +2,7 @@
 
 ## Install
 
-Check the [readme](https://github.com/daisy/ace-gui/blob/master/README.md) for more information on how to download the latest version of Ace App.
+Please check the [readme](https://github.com/daisy/ace-gui/blob/master/README.md) for more information on how to download the latest version of Ace App.
 
 The following screenshots illustrate the process of installing Ace App on MacOS:
 
@@ -56,5 +56,6 @@ The "Settings" menu item in the panel on the left opens a modal popup dialog whe
 
 ![screenshot 11](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp11.png)
 
-The top-level system menu bar "View" -> "Show in Finder" (the actual Windows, Linux and MacOS naming may differ) opens a filesystem explorer pointing to the location of the Ace report, as per the default path specified in the settings dialog.
+The top-level system menu bar "View" -> "Show in Finder" (note that the actual Windows, Linux and MacOS naming may differ) opens a filesystem explorer pointing to the location of the Ace report, as per the default path specified in the settings dialog.
 
+This is the end of this quick-start guide.

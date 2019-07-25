@@ -20,11 +20,15 @@ Alternatively, a "file chooser" can be opened by using the top-level system menu
 
 ![screenshot 4](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp4.png)
 
+## Running an Accessibility Evaluation
+
 For this demonstration, let's use the file named `accessible_epub_3.epub` downloaded from the IDPF's [EPUB3 samples website](http://idpf.github.io/epub3-samples/30/samples.html).
 
 The accessibility evaluation process may take some time (usually, no more than a few seconds), as shown by a "spinner" progress indicator, and as specified in the logging area at the bottom of the window.
 
 ![screenshot 5](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp5.png)
+
+## Using the Report
 
 Once the process is completed, the Ace report is presented using multiple section tabs. The default section shows a summary of all information, including statistics about accessibility violations.
 
@@ -46,13 +50,17 @@ The other section tabs "metadata", "outlines" and "images" function in exactly t
 
 The report can be exported as a zip archive, using the "Export" menu item in the panel on the left. The report can be re-generated using the "Rerun" menu item. These commands are also available in the top-level system menu bar, inside the "File" submenu.
 
+## Using the DAISY Knowledge Base
+
 Note the [DAISY Knowledge Base](http://kb.daisy.org/publishing/docs/) ("KB") links in the right-most "Details" column. When clicked, these links open a separate window loaded with the local offline version of the "KB" documentation, from which the online web version can be reach too (see the red "GO ONLINE" link in the upper right corner of the window, which opens the default web browser to the corresponding "KB" URL):
 
 ![screenshot 10](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp10.png)
 
 The DAISY Knowledge Base can also be opened directly from the top-level system menu bar, "Help" -> "Knowledge Base" (Local/Offline, Web/Online).
 
-The "Settings" menu item in the panel on the left opens a modal popup dialog where user preferences can be set. This includes the language selection (currently French and English), as well as advanced parameters for the underlying Ace tool (these normally do not need customizing).
+## Configuring User Preferences
+
+The "Settings" menu item in the panel on the left opens a modal popup dialog where user preferences can be set. This includes the language selection (currently French and English), as well as advanced parameters for the underlying Ace tool (these normally do not need customizing):
 
 ![screenshot 11](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp11.png)
 

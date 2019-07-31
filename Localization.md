@@ -6,9 +6,11 @@ https://github.com/daisy/ace/wiki/Localization
 # Ace (GUI) Localization
 
 The currently-supported languages are:
+
 * English (credits @marisademeglio @rdeltour @danielweck)
-* French (credits @danielweck)
+* French (credits @danielweck @rdeltour)
 * Spanish (credits @nvdaes)
+* ((Pending)) Portuguese-Brazil (credits @thiagoeec)
 
 # Updating Existing Localization Resources / Contributing New Languages
 

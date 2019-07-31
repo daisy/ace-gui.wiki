@@ -16,6 +16,10 @@ In both cases, GitHub Pull Requests must be created in order to propose edits to
 
 https://github.com/daisy/ace-gui/tree/master/src/shared/l10n/locales
 
+...please, also update the name of the language itself in this file:
+
+https://github.com/daisy/ace-gui/blob/master/src/shared/l10n/localize.js
+
 # Utilities
 
 Under the hood, Ace GUI utilizes the `i18next` library in order to handle the localization resources at runtime (i.e. JSON files). There are a number of utilities that can ease the process of comparing language keys / values, detecting missing entries, etc.:

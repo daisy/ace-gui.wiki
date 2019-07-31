@@ -8,6 +8,7 @@ https://github.com/daisy/ace/wiki/Localization
 The currently-supported languages are:
 * English
 * French
+* Spanish
 
 # Updating Existing Localization Resources / Contributing New Languages
 

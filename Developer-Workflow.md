@@ -73,8 +73,9 @@ Please visit [this dedicated wiki page](https://github.com/daisy/ace-gui/wiki/Lo
 
 * A useful command to ensure the date/time of the Git tag is the same as the last Git commit in the `master` branch:
 ```
-GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" \
-git tag -a "v1.0.0" develop -m "tag v1.0.0" \
-&& git push --tags origin develop \
+GIT_COMMITTER_DATE="$(git show master --format=%aD | head -1)" \
+git tag -a "v1.0.0" master -m "tag v1.0.0" \
+&& git push --tags origin master \
 && git tag --list --format='%(refname)   %(taggerdate)'
 ```
+* Quick reminder of how to delete an erroneous tag (local and remote removal): `git tag -d v1.0.0 && git push origin :refs/tags/v1.0.0`

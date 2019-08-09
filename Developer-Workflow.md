@@ -68,3 +68,13 @@ At the moment, Ace App depends on a special branch of the Ace core project, inst
 ## Localization (Translations)
 
 Please visit [this dedicated wiki page](https://github.com/daisy/ace-gui/wiki/Localization) to learn more about how language resources are created and maintained.
+
+## Release Tagging
+
+* A useful command to ensure the date/time of the Git tag is the same as the last Git commit in the `master` branch:
+```
+GIT_COMMITTER_DATE="$(git show develop --format=%aD | head -1)" \
+git tag -a "v1.0.0" develop -m "tag v1.0.0" \
+&& git push --tags origin develop \
+&& git tag --list --format='%(refname)   %(taggerdate)'
+```

@@ -61,6 +61,10 @@ At the moment, Ace App depends on a special branch of the Ace core project, inst
 * `yarn package:win` (creates the Windows NSIS installer, currently unsigned)
 * `yarn package:mac` (creates the MacOS DMG installer, requires the DAISY EV Code Signing Certificate and invokes the Apple Notarization process)
 
+## Dependency Maintenance
+
+* [`ncu`](https://www.npmjs.com/package/npm-check-updates) is recommended to discover out of date NPM packages, and to subsequently `yarn upgrade` or `rm -rf node_modules && rm yarn.lock && yarn install` (which, in both cases, will update `yarn.lock` to match frozen versions of the latest available and approved dependencies).
+
 ## Localization (Translations)
 
 Please visit [this dedicated wiki page](https://github.com/daisy/ace-gui/wiki/Localization) to learn more about how language resources are created and maintained.

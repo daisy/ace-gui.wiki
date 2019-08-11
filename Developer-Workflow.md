@@ -60,6 +60,11 @@ At the moment, Ace App depends on a special branch of the Ace core project, inst
 * `yarn package:linux` (creates the Linux distributable Debian package and AppImage)
 * `yarn package:win` (creates the Windows NSIS installer, currently unsigned)
 * `yarn package:mac` (creates the MacOS DMG installer, requires the DAISY EV Code Signing Certificate and invokes the Apple Notarization process)
+* `yarn package:mac:skip-notarization` (skips Apple's Notarization)
+* `yarn package:mac:dev` (skips Apple's Notarization, development build with React + Redux web inspectors etc.)
+* `yarn package:linux:dev` (development build with React + Redux web inspectors etc.)
+* `yarn package:win:dev` (development build with React + Redux web inspectors etc.)
+* `yarn package:mac:dev` (development build with React + Redux web inspectors etc.)
 
 ## Dependency Maintenance
 

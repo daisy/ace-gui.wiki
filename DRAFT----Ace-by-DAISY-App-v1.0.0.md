@@ -16,6 +16,7 @@ Here is a list of notable changes since the [previous release](https://github.co
 * Added EPUB file extension associations, so that users can double-click on publications, or "open with" from file explorer, or drag and drop onto the application icon.
 * Fixed filesystem issues related to the Ace log file, which is now uniquely allocated to Ace App (i.e. does not collide with Ace CLI anymore). Older log files are automatically cleaned up to avoid cluttering the logging folder.
 * Fixed a timing issue with some EPUB documents which was causing empty Ace reports.
+* Improved drag-and-drop support (better visual feedback)
 * Various user interface tweaks and screen reader accessibility improvements. For more information, see the additional change log below:
 
 ## Release Notes - Full Change Log
@@ -23,6 +24,7 @@ Here is a list of notable changes since the [previous release](https://github.co
 Here is an additional list of notable updates since the [previous release](https://github.com/daisy/ace-gui/releases/tag/v1.0.0-rc.1):
 
 * The user-chosen language is now reflected correctly in the root of the HTML user interface.
+* When the locale is changed, an already-loaded report is re-generated.
 * Improved semantic role for user interface landmarks (accessibility improvement).
 * Screen reader now receives polite ARIA live region notifications to display logging messages.
 * During multiple, successive accessibility evaluations, the state of the report table view is now reset properly (e.g. pagination).

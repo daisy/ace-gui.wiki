@@ -17,6 +17,7 @@ Here is a list of notable changes since the [previous release](https://github.co
 * Fixed filesystem issues related to the Ace log file, which is now uniquely allocated to Ace App (i.e. does not collide with Ace CLI anymore). Older log files are automatically cleaned up to avoid cluttering the logging folder.
 * Fixed a timing issue with some EPUB documents which was causing empty Ace reports.
 * Improved drag-and-drop support (better visual feedback)
+* Fixed a bug related to `dcterms:conformsTo` metadata which was crashing the report view
 * Various user interface tweaks and screen reader accessibility improvements. For more information, see the additional change log below:
 
 ## Release Notes - Full Change Log

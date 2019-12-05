@@ -1,13 +1,13 @@
 <img src="https://raw.githack.com/daisy/ace-gui/master/src/renderer/assets/logo.svg" alt="" width="150" align="left"/>
 
-**This is version `1.0.0` of the Ace by DAISY App, the official graphical user interface for the EPUB accessibility checker developed by the [DAISY Consortium](http://daisy.org). The Ace App is available for the Windows, MacOS and Linux desktop operating systems.**
+**This is version "version 1" of the Ace by DAISY App, the official graphical user interface for the EPUB accessibility checker developed by the [DAISY Consortium](http://daisy.org). The Ace App is available for the Windows, MacOS and Linux desktop operating systems.**
 
 <br/>
 <br/>
 
 ## Release Notes - Summary
 
-Here is a list of notable changes since the [previous release](https://github.com/daisy/ace-gui/releases/tag/v1.0.0-rc.1):
+Here is a list of notable changes in version `1.0.1` since the [previous release](https://github.com/daisy/ace-gui/releases/tag/v1.0.0-rc.1):
 
 * Added Spanish and Portuguese localizations, see contributor credits in the [localization](https://github.com/daisy/ace-gui/wiki/Localization) wiki page.
 * Updated Axe to version [3.4.0](https://github.com/dequelabs/axe-core/blob/develop/CHANGELOG.md), which now supports Spanish and Portuguese languages (same contributors).
@@ -61,12 +61,12 @@ Developers are encouraged to check the [project homepage](https://github.com/dai
 
 ## Installation
 
-* **MacOS**: download the [DMG file](https://github.com/daisy/ace-gui/releases/download/v1.0.0/Ace.by.DAISY-1.0.0.dmg), open it, and drag the `Ace by DAISY.app` file into your Applications folder.
-* **Windows**: download the [NSIS installer](https://github.com/daisy/ace-gui/releases/download/v1.0.0/Ace.by.DAISY.Setup.1.0.0.exe), and follow the step-by-step instructions. Please ignore the security warning messages, they are due to the application [not being signed yet](https://github.com/daisy/ace-gui/issues/15).
-* **Linux**: download the [AppImage file](https://github.com/daisy/ace-gui/releases/download/v1.0.0/Ace.by.DAISY-1.0.0.AppImage), and double-click the icon to immediately start using the application. Alternatively, you may download the [Debian package](https://github.com/daisy/ace-gui/releases/download/v1.0.0/ace-gui_1.0.0_amd64.deb) to install the app via your package manager (e.g. `sudo apt install ace-gui_1.0.0_amd64.deb`).
+* **MacOS**: download the [DMG file](https://github.com/daisy/ace-gui/releases/download/v1.0.1/Ace.by.DAISY-1.0.1.dmg), open it, and drag the `Ace by DAISY.app` file into your Applications folder.
+* **Windows**: download the [NSIS installer](https://github.com/daisy/ace-gui/releases/download/v1.0.1/Ace.by.DAISY.Setup.1.0.1.exe), and follow the step-by-step instructions. Please ignore the security warning messages, they are due to the application [not being signed yet](https://github.com/daisy/ace-gui/issues/15).
+* **Linux**: download the [AppImage file](https://github.com/daisy/ace-gui/releases/download/v1.0.1/Ace.by.DAISY-1.0.1.AppImage), and double-click the icon to immediately start using the application. Alternatively, you may download the [Debian package](https://github.com/daisy/ace-gui/releases/download/v1.0.1/ace-gui_1.0.1_amd64.deb) to install the app via your package manager (e.g. `sudo apt install ace-gui_1.0.1_amd64.deb`).
 
 ## Developer Notes
 
-The source code for this `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.0.0) as `v1.0.0`. Under the hood, the [latest pre-release build](https://www.npmjs.com/package/@daisy/ace/v/next) of Ace is used (version `v1.2.0-beta.x`). The Ace App is therefore based on a special [code branch](https://github.com/daisy/ace/pull/229) of the core Ace project, which satisfies the technical requirements of the desktop graphical user interface. This branch includes an [up to date version](https://github.com/dequelabs/axe-core/blob/develop/CHANGELOG.md) of Axe.
+The source code for this `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.0.1) as `v1.0.1`. Under the hood, the [latest pre-release build](https://www.npmjs.com/package/@daisy/ace/v/next) of Ace is used (version `v1.2.0-beta.x`). The Ace App is therefore based on a special [code branch](https://github.com/daisy/ace/pull/229) of the core Ace project, which satisfies the technical requirements of the desktop graphical user interface. This branch includes an [up to date version](https://github.com/dequelabs/axe-core/blob/develop/CHANGELOG.md) of Axe.
 
 More information in this developer-oriented [wiki page](https://github.com/daisy/ace-gui/wiki/Developer-Workflow).

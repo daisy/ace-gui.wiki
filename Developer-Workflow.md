@@ -14,7 +14,7 @@ The source code for the latest `ace-gui` release is [tagged](https://github.com/
 ## Prerequisites
 
 * [NodeJS and NPM](https://nodejs.org)
-* [Yarn](https://yarnpkg.com)
+* [Yarn](https://classic.yarnpkg.com/lang/en/) ("classic" version `1.x`)
 
 ## Preflight
 

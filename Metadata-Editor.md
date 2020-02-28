@@ -30,6 +30,10 @@ Once metadata is edited from the Ace App user interface, changes are reflected i
 
 ![screenshot 16](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_16.png)
 
+The screenshot below shows the exact same metadata in the Ace App user interface (much simpler/friendlier to manipulate than the raw XML code!)
+
+![screenshot 15](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_15.png)
+
 So, let's now walk through the relevant workflow steps.
 
 ### Accessibility evaluation report
@@ -54,15 +58,20 @@ As shown in the screenshot above, a link to the DAISY Knowledge Base is provided
 
 ![screenshot 4](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_04.png)
 
-Some metadata fields have predefined values, in which case a list of options is automatically presented to assist the user when editing metadata, using one of multiple values per field (e.g. `accessMode` which accepts several comma-separated tokens, in its raw XML form). The following two screenshots demonstrate adding two distinct tokens for the `accessMode` metadata property.
+Some metadata fields have predefined values, in which case a list of options is automatically presented to assist the user when editing metadata, using one of multiple values per field (e.g. `accessMode` which accepts several comma-separated tokens, in its raw XML form).
 
 ![screenshot 5](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_05.png)
 
 ![screenshot 6](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_06.png)
 
+The two screenshots above demonstrate adding two distinct tokens for the `accessMode` metadata property.
+
 ![screenshot 7](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_07.png)
+
 ![screenshot 8](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_08.png)
+
+The two screenshots above show how the bottom selector (i.e. pull-down list of predefined metadata items) can be used to add other metadata properties, such as another `accessMode`. The screenshot below shows a different type of field, here the multiline text input for the "accessibility summary".
+
 ![screenshot 9](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_09.png)
 
-
-![screenshot 15](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_15.png)
+This is the end of this "quick start" guide.

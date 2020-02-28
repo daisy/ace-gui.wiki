@@ -58,7 +58,7 @@ As shown in the screenshot above, a link to the DAISY Knowledge Base is provided
 
 ![screenshot 4](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_04.png)
 
-Some metadata fields have predefined values, in which case a list of options is automatically presented to assist the user when editing metadata, using one of multiple values per field (e.g. `accessMode` which accepts several comma-separated tokens, in its raw XML form).
+Some metadata fields have predefined values, in which case a list of options is automatically presented to assist the user when editing metadata, using one or multiple values per field (e.g. `accessMode` which accepts several comma-separated tokens, in its raw XML form).
 
 ![screenshot 5](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_05.png)
 

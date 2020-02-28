@@ -44,13 +44,22 @@ The metadata tab gives more detailed insight, and the "accessibility" column can
 
 ![screenshot 2](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_02.png)
 
-Scrolling down to the bottom of the page reveals the summary of issues found, such as missing accessibility metadata. The "edit" button will open the metadata editor (which is a modal popup dialog).
+Scrolling down to the bottom of the page reveals the summary of issues found, such as missing accessibility metadata (required ones are marked as "serious" violations, recommended ones as "moderate" violations). The "edit" button will open the metadata editor (which is a modal popup dialog).
 
+### The metadata editor popup modal dialog
 
 ![screenshot 3](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_03.png)
+
+As shown in the screenshot above, a link to the DAISY Knowledge Base is provided to assist users when editing accessibility-related metadata. The rows highlighted in red help pin-point invalid metadata. Here for example, there are missing items, either required ones ("serious" violations) or recommended ones ("moderate" violations).
+
 ![screenshot 4](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_04.png)
+
+Some metadata fields have predefined values, in which case a list of options is automatically presented to assist the user when editing metadata, using one of multiple values per field (e.g. `accessMode` which accepts several comma-separated tokens, in its raw XML form). The following two screenshots demonstrate adding two distinct tokens for the `accessMode` metadata property.
+
 ![screenshot 5](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_05.png)
+
 ![screenshot 6](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_06.png)
+
 ![screenshot 7](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_07.png)
 ![screenshot 8](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_08.png)
 ![screenshot 9](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_09.png)

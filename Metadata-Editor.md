@@ -22,7 +22,6 @@ For example, the downloadable "assets" in the `[latest-windows]` section contain
 ![screenshot 10](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_10.png)
 ![screenshot 11](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_11.png)
 ![screenshot 12](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_12.png)
-![screenshot 13](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_13.png)
 ![screenshot 14](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_14.png)
 ![screenshot 15](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_15.png)
 ![screenshot 16](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_16.png)

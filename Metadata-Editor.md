@@ -10,8 +10,43 @@ For example, the downloadable "assets" in the `[latest-windows]` section contain
 
 ## Workflow (screenshots)
 
+### Accessibility evaluation, unzipped EPUB
+
+![screenshot 11](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_11.png)
+
+Ace App can run accessibility evaluations on a packaged / zipped EPUB, as well as on a unpackaged / unzipped publication (i.e. a folder). In the former case, Ace App will unzip the EPUB package into a temporary folder, in order to perform the accessibility checks on individual publication resources. Note that ; as shown in the screenshot above ; this temporary folder also contains the most recent report (JSON, HTML and other "data" files, which can be saved as a zip file using the "export" function in Ace App). In the latter case (i.e. the EPUB is already unzipped), Ace App runs the accessibility checks directly from the unpackaged publication.
+
+In this test / pre-release build of Ace App, the filesystem explorer is automatically open so that advanced users (early adopters / testers) can take a look at the publication contents (for example, to update the ISBN/identifier according to the changes made to accessibility metadata). In a future release, Ace App will provide a function to automatically zip the publication back into a single EPUB file.
+
+### Accessibility metadata in the publication's OPF file (XML)
+
+![screenshot 12](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_12.png)
+
+Ace App will edit metadata directly inside the publication's OPF file (XML syntax). The screenshot above shows the file named `package.opf`, and the screenshot below shows the default metadata it contains.
+
+![screenshot 14](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_14.png)
+
+Once metadata is edited from the Ace App user interface, changes are reflected in the OPF / XML file, as shown in the screenshot below.
+
+![screenshot 16](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_16.png)
+
+So, let's now walk through the relevant workflow steps.
+
+### Accessibility evaluation report
+
+![screenshot 10](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_10.png)
+
+As the screenshot above shows, the "violations" tab can be used to discover metadata-related issues, by setting the filter to the "EPUB" category, and by sorting the "Rule" column alphabetically to group together the rows where the label starts with "metadata-".
+
 ![screenshot 1](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_01.png)
+
+The metadata tab gives more detailed insight, and the "accessibility" column can be used to identify which metadata items are present (here in this example, none).
+
 ![screenshot 2](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_02.png)
+
+Scrolling down to the bottom of the page reveals the summary of issues found, such as missing accessibility metadata. The "edit" button will open the metadata editor (which is a modal popup dialog).
+
+
 ![screenshot 3](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_03.png)
 ![screenshot 4](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_04.png)
 ![screenshot 5](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_05.png)
@@ -19,9 +54,6 @@ For example, the downloadable "assets" in the `[latest-windows]` section contain
 ![screenshot 7](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_07.png)
 ![screenshot 8](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_08.png)
 ![screenshot 9](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_09.png)
-![screenshot 10](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_10.png)
-![screenshot 11](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_11.png)
-![screenshot 12](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_12.png)
-![screenshot 14](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_14.png)
+
+
 ![screenshot 15](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_15.png)
-![screenshot 16](https://raw.githubusercontent.com/daisy/ace-gui/master/doc/AceApp_MetaDataEditor_16.png)

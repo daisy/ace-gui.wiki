@@ -24,20 +24,7 @@ At the moment, Ace App depends on a special branch of the Ace core project, inst
 * `git clone https://github.com/daisy/ace.git`
 * `cd ace`
 * `git checkout ace-next-local-packs` (this branch corresponds to [this Pull Request](https://github.com/daisy/ace/pull/315))
-* `rm -rf node_modules && rm -rf packages/*/node_modules` (this is really only needed if `yarn install` was already invoked) 
-* `rm -rf packages/*/lib` (this is really only needed if `yarn build` was already invoked)
-* `rm yarn.lock` (this is necessary to reset the file paths of the local NPM dependencies)
-* `yarn cache clean` (this is an optional, but strongly-recommended step, as local packages are cached too)
-* `yarn install`
-* `git status && git --no-pager diff` (this should show `yarn.lock` changes)
-* `rm -rf node_modules/@daisy && rm -rf packages/*/node_modules/@daisy`
-* `VERBOSE=1 yarn build` (this builds the source code into the local `packages/*/lib` folders)
-* `yarn upgrade`
-* `git status && git --no-pager diff` (this should show `yarn.lock` changes)
-* `yarn test`
-* `yarn test-cli`
-* `yarn test-electron`
-* `yarn test-electron-cli`
+* `yarn ace-app-prepare`
 
 ## Build, Run, Package
 

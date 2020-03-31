@@ -25,6 +25,7 @@ At the moment, Ace App depends on a special branch of the Ace core project, inst
 * `cd ace`
 * `git checkout ace-next-local-packs` (this branch corresponds to [this Pull Request](https://github.com/daisy/ace/pull/315))
 * `yarn ace-app-prepare`
+* `yarn test-all`
 
 ## Build, Run, Package
 

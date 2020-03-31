@@ -1,6 +1,6 @@
 ## Dependencies
 
-The source code for the latest `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.0.0-rc.1) as `v1.0.0-rc.1`. Under the hood, the [latest version](https://github.com/daisy/ace/releases/tag/v1.1.1) of Ace is used (`v1.1.1`). However, instead of using the official [NPM packages](https://www.npmjs.com/org/daisy), the Ace App is based on a special [code branch](https://github.com/daisy/ace/pull/229) of the core Ace project, which satisfies the technical requirements of the desktop graphical user interface. This branch includes a slightly more [up to date version](https://github.com/dequelabs/axe-core/blob/develop/CHANGELOG.md#331-2019-07-23) of Axe.
+The source code for the latest `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.0.1) as `v1.0.1`. Under the hood, the [latest version](https://github.com/daisy/ace/pull/314) of Ace is used (`v1.2-beta.x`, which is published as an [NPM package](https://www.npmjs.com/org/daisy).
 
 ## Technologies
 

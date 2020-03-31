@@ -23,7 +23,7 @@ At the moment, Ace App depends on a special branch of the Ace core project, inst
 * `cd MY_ACE_FOLDER` (choose your folder name / filesystem location)
 * `git clone https://github.com/daisy/ace.git`
 * `cd ace`
-* `git checkout ace-next-local-packs` (this branch corresponds t [this Pull Request](https://github.com/daisy/ace/pull/315))
+* `git checkout ace-next-local-packs` (this branch corresponds to [this Pull Request](https://github.com/daisy/ace/pull/315))
 * `rm -rf node_modules && rm -rf packages/*/node_modules` (this is really only needed if `yarn install` was already invoked) 
 * `rm -rf packages/*/lib` (this is really only needed if `yarn build` was already invoked)
 * `rm yarn.lock` (this is necessary to reset the file paths of the local NPM dependencies)

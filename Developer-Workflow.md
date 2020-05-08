@@ -1,6 +1,6 @@
 ## Dependencies
 
-The source code for the latest `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.1.1) as `v1.1.1`. Under the hood, the [latest version](https://github.com/daisy/ace/pull/314) of Ace is used (`v1.2-beta.x`, which is published as an [NPM package](https://www.npmjs.com/org/daisy)).
+The source code for the latest `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.1.2) as `v1.1.2`. Under the hood, the [latest version](https://github.com/daisy/ace/pull/314) of Ace is used (`v1.2-beta.x`, which is published as an [NPM package](https://www.npmjs.com/package/@daisy/ace/v/next)).
 
 ## Technologies
 

@@ -1,6 +1,6 @@
 ## Dependencies
 
-The source code for the latest `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.1.2) as `v1.1.2`. Under the hood, the [latest version](https://github.com/daisy/ace/pull/314) of Ace is used (`v1.2-beta.x`, which is published as an [NPM package](https://www.npmjs.com/package/@daisy/ace/v/next)).
+The source code for the latest `ace-gui` release is [tagged](https://github.com/daisy/ace-gui/tree/v1.1.3) as `v1.1.3`.
 
 ## Technologies
 
@@ -16,29 +16,17 @@ The source code for the latest `ace-gui` release is [tagged](https://github.com/
 * [NodeJS and NPM](https://nodejs.org)
 * [Yarn](https://classic.yarnpkg.com/lang/en/) ("classic" version `1.x`)
 
-## Preflight
-
-At the moment, Ace App depends on a special branch of the Ace core project, instead of the official NPM packages (see the above [Dependencies section](#dependencies)). The following steps are therefore necessary:
-
-* `cd MY_ACE_FOLDER` (choose your folder name / filesystem location)
-* `git clone https://github.com/daisy/ace.git`
-* `cd ace`
-* `git checkout ace-next-local-packs` (this branch corresponds to [this Pull Request](https://github.com/daisy/ace/pull/315))
-* `yarn ace-app-prepare`
-* `yarn test-all`
-
 ## Build, Run, Package
 
-* `cd MY_ACE_FOLDER` (same filesystem location as specified in the above [Preflight section](#preflight))
+* `cd MY_ACE_FOLDER` (choose your folder name / filesystem location)
 * `git clone https://github.com/daisy/ace-gui.git`
 * `cd ace-gui`
 * `git checkout master`
 * `git submodule init && git submodule update` (this sets up the DAISY Knowledge Base [Git submodule](https://github.com/daisy/kb))
 * `rm -rf node_modules` (this is really only needed if `yarn install` was already invoked)
-* `rm yarn.lock` (this is necessary to reset the file paths of the local NPM dependencies)
 * `yarn cache clean` (this is an optional, but strongly-recommended step, as local packages are cached too)
 * `yarn install`
-* `git status && git --no-pager diff` (this should show `yarn.lock` changes)
+* `git status && git --no-pager diff` (this should show NO `yarn.lock` changes)
 * `yarn clean`
 * `yarn start:dev` (launches the app after compiling in development mode, with a file watcher)
 * `yarn start:dev_` (launches the app after compiling in development mode, no file watcher)

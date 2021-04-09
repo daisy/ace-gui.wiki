@@ -52,6 +52,12 @@ The source code for the latest `ace-gui` release is [tagged](https://github.com/
 
 Please visit [this dedicated wiki page](https://github.com/daisy/ace-gui/wiki/Localization) to learn more about how language resources are created and maintained.
 
+## Code signing and Notarization
+
+* After `yarn package:mac`:
+* `codesign --test-requirement="=notarized" --verify --verbose dist/mac/Ace\ by\ DAISY.app`
+* `spctl -a -vv dist/mac/Ace\ by\ DAISY.app`
+
 ## Release Tagging
 
 * A useful command to ensure the date/time of the Git tag is the same as the last Git commit in the `master` branch:

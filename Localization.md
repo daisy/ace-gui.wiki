@@ -11,6 +11,7 @@ The currently-supported languages are:
 * French (credits @danielweck @rdeltour)
 * Spanish (credits @nvdaes)
 * Portuguese-Brazil (credits @thiagoeec)
+* Danish (credits @ddfreiling @MyDK)
 
 # Updating Existing Localization Resources / Contributing New Languages
 

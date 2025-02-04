@@ -35,3 +35,8 @@ https://github.com/daisy/ace-gui/blob/master/src/shared/l10n/localize.js
 Under the hood, Ace utilizes the `i18next` library in order to handle the localization resources at runtime (i.e. JSON files). There are a number of utilities that can ease the process of comparing language keys / values, detecting missing entries, etc.:
 
 https://www.i18next.com/overview/plugins-and-utils
+
+# GitLocalize
+
+* https://gitlocalize.com/repo/9595
+* https://gitlocalize.com/repo/9596
